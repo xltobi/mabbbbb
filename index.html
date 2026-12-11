@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#17112e">
+<title>Mabel's Little Universe ✦</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="bg-orb orb-a"></div><div class="bg-orb orb-b"></div><div class="bg-orb orb-c"></div>
+<div class="sparkles" id="sparkles"></div>
+
+<main class="app">
+  <header class="topbar">
+    <div class="brand"><span class="brand-dot">✦</span> THE MABEL PROJECT</div>
+    <div class="top-note">made with intention <span>♡</span></div>
+  </header>
+
+  <section class="page active" id="home">
+    <div class="hero-copy">
+      <div class="pill"><span class="pulse"></span> A LITTLE SOMETHING FOR SOMEONE SPECIAL</div>
+      <h1>Hey,<br><span class="gradient-text">Mabel.</span></h1>
+      <p class="hero-sub">I made you a tiny corner of the internet.<br>There's something I want you to know.</p>
+      <button class="main-btn" id="startBtn">Come on in <span>↗</span></button>
+      <div class="micro-note">PLEASE OPEN WITH SOUND OFF / TAKE YOUR TIME</div>
+    </div>
+    <div class="hero-art" aria-label="Decorative 3D gift illustration">
+      <div class="orbit orbit-one"></div><div class="orbit orbit-two"></div>
+      <div class="float-star star-one">✦</div><div class="float-star star-two">✧</div>
+      <div class="gift-3d">
+        <div class="gift-top"></div><div class="gift-front"><div class="gift-ribbon-v"></div><div class="gift-ribbon-h"></div></div>
+        <div class="gift-side"></div><div class="gift-bow"><i></i><b></b><em></em></div>
+      </div>
+      <div class="art-caption">A little gift<br><b>just for you</b></div>
+    </div>
+    <div class="bottom-hint">SCROLL IS OPTIONAL · THE BUTTON IS NOT <span>↓</span></div>
+  </section>
+
+  <section class="page" id="portal">
+    <div class="section-kicker">✦ BEFORE THE LETTER ✦</div>
+    <h2>One tiny question.</h2>
+    <p class="section-sub">Are you ready for a little reminder?</p>
+    <div class="bubble-row">
+      <button class="bubble bubble-yes" id="yesBtn"><span>♡</span><b>I'm ready</b><small>open my note</small></button>
+      <button class="bubble bubble-curious" id="curiousBtn"><span>✧</span><b>I'm curious</b><small>show me</small></button>
+    </div>
+    <p class="playful" id="portalReply">Choose whichever feels like you. No wrong answer.</p>
+    <div class="tiny-decoration">✦　♡　✧　♡　✦</div>
+  </section>
+
+  <section class="page" id="letter">
+    <div class="section-kicker">A NOTE FROM YOUR BEST FRIEND</div>
+    <div class="letter-stage">
+      <div class="letter-shadow"></div>
+      <article class="letter-card">
+        <div class="card-top"><span>PERSONAL NOTE</span><span>01 / 03</span></div>
+        <div class="card-sticker">♡</div>
+        <h2>Dear <span class="gradient-text">Mabel</span>,</h2>
+        <p class="letter-lead">Omo, I don't even know where to start, but I need you to know that I'm genuinely sorry.</p>
+        <p>I'm sorry for what happened this morning, and for the ways I've been treating you. I know you might feel like I don't care, or like I've seen you finish and started taking you for granted. Nah. That isn't true, and I'm sorry my actions have made you feel that way.</p>
+        <p>I know I can be a difficult person sometimes, and I won't pretend that the problem is always somewhere else. I have things I need to work on, and I want to do better.</p>
+        <p>You're a good, beautiful and smart person. And yes, I mean <strong>beautiful</strong>. Sometimes I'm walking with you and notice people looking back when you pass, and I'm just there thinking, “Yeah, that's my best friend.” I'm proud of you. I'm proud to be your friend.</p>
+        <div class="card-footer"><span>KEEP GOING</span><span>✦</span></div>
+      </article>
+    </div>
+    <button class="main-btn next-btn" id="nextLetter">There's more <span>→</span></button>
+  </section>
+
+  <section class="page" id="letterTwo">
+    <div class="section-kicker">AND I NEED YOU TO KNOW THIS</div>
+    <div class="letter-stage">
+      <div class="letter-shadow shadow-two"></div>
+      <article class="letter-card card-two">
+        <div class="card-top"><span>PERSONAL NOTE</span><span>02 / 03</span></div>
+        <div class="card-sticker sticker-two">✧</div>
+        <h2>You matter.<br><span class="gradient-text">A lot.</span></h2>
+        <p>I sometimes wish you could see yourself the way I see you. I wish you could feel how much I admire you. And I hope, with time, I can also become someone you're proud to call your best friend. I'm working towards that.</p>
+        <p>And please, don't ever see yourself as a burden or a stranger to me, or to this house. When I say we love having you here, I mean it. I speak for two when I say this place would honestly be boring without you.</p>
+        <p>I know one message won't magically fix everything. I don't expect you to just forget how you felt. I only want to own my part, apologise properly, and show you through my actions that I value you.</p>
+        <p class="letter-lead">You matter to me, Mabel. More than I probably say.</p>
+        <div class="card-footer"><span>ALWAYS APPRECIATED</span><span>♡</span></div>
+      </article>
+    </div>
+    <button class="main-btn next-btn" id="finalBtn">One last thing <span>→</span></button>
+  </section>
+
+  <section class="page" id="final">
+    <div class="final-confetti" id="confetti"></div>
+    <div class="final-icon">♡</div>
+    <div class="section-kicker">A LITTLE REMINDER, ALWAYS</div>
+    <h2 class="final-title">You have a place<br><span class="gradient-text">in my world.</span></h2>
+    <p class="final-copy">Thank you for the laughter, the presence, and all the little things that make this place feel less boring.</p>
+    <div class="promise-card">
+      <span class="promise-spark">✦</span>
+      <p>I hope my actions catch up<br>with the words.</p>
+      <small>I'm sorry, Mabel. ❤️</small>
+    </div>
+    <p class="final-sign">— Your best friend</p>
+    <button class="main-btn replay-btn" id="replayBtn">Read it again <span>↺</span></button>
+    <div class="bottom-hint">END OF THE PAGE · NOT THE END OF THE FRIENDSHIP</div>
+  </section>
+</main>
+<script src="script.js"></script>
+</body>
+</html>
